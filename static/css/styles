@@ -1,0 +1,10 @@
+/* Simple custom overrides */
+.hero-img { height: 480px; object-fit: cover; }
+.sponsor-logo { max-height: 80px; object-fit: contain; }
+.card-img-top { height: 220px; object-fit: cover; }
+
+/* Make images responsive for mobile */
+@media (max-width: 576px) {
+  .hero-img { height: 220px; }
+  .card-img-top { height: 160px; }
+}
